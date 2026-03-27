@@ -9,11 +9,12 @@
 - 📫 How to reach me: [kaloyan.tech](https://kaloyan.tech)
 - 😄 Felling: [TEDxAUBG](https://tedxaubg.com)-y
 
+<!-- 
 <br>
 <br>
 <br>
-<!-- &bgcolor=0D1116&textcolor=C8D1D9&titlecolor=C8D1D9 -->
 <img src="https://myreadme.vercel.app/api/embed/KokosTech?panels=userstatistics,toprepositories,toplanguages,commitgraph&color=1F6FEB" alt="reimaginedreadme" />
 <br>
+-->
 
 <p align="left"><img src="https://komarev.com/ghpvc/?username=kokostech" alt="kokostech" /></p>
