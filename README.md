@@ -2,12 +2,12 @@
 
 # Hey 👋, I'm Kaloyan
 ### CS Student @ TUES, Bulgaria
-
+<!-- 
 - 🔭 I’m currently working on my [diploma project](https://github.com/KokosTech/lenslend)
 - 🌱 I’m currently learning **NestJS & NextJS**
+-->
 - 📫 How to reach me: [kaloyan.tech](https://kaloyan.tech)
-- 😄 Felling: based
-- 🫠 1,000 commits by the end of 2023
+- 😄 Felling: [TEDxAUBG](https://tedxaubg.com)-y
 
 <br>
 <br>
