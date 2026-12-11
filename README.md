@@ -1,7 +1,7 @@
 <img align="right" width=300 src="https://kaloyan.tech/assets/me_cyrcl.png?v=2" />
 
 # Hey 👋, I'm Kaloyan
-### CS Student @ TUES, Bulgaria
+### CS Student @ AUBG
 <!-- 
 - 🔭 I’m currently working on my [diploma project](https://github.com/KokosTech/lenslend)
 - 🌱 I’m currently learning **NestJS & NextJS**
